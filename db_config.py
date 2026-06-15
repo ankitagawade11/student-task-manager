@@ -2,12 +2,13 @@ import mysql.connector
 
 def get_database_connection():
 
-    connection = mysql.connector.connect(
+    connection=mysql.connector.connect(
+        
         host="gateway01.ap-southeast-1.prod.aws.tidbcloud.com",
-        user="2pXgCHy6gp6mQqJ.root",
-        password="BuQ1fECk3AY0dkPc",
+        user="4GUZLcpERdr7Xvp.root",
+        password="n2eYiZaptMgrJzy4",
         database="student_task_manager",
-        port=4000
-    )
-
+        port="4000"
+        )
+    
     return connection
